@@ -1,3 +1,4 @@
+document.getElementById('home').classList.add('active');
 document.querySelectorAll('a[href^="#"]').forEach(link => {
   link.addEventListener('click', function(e) {
     e.preventDefault();
