@@ -256,3 +256,11 @@ section {
 section.active {
   display: block !important;
 }
+body {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 25%, #a18cd1 50%, #fbc2eb 75%, #ffecd2 100%);
+  background-attachment: fixed;
+}
+
+header {
+  background: linear-gradient(90deg, #667eea, #764ba2, #f093fb) !important;
+}
