@@ -253,7 +253,7 @@ section h2 {
 section {
   display: none;
 }
-section#home {
+section.active {
   display: block;
 }
 section.active {
